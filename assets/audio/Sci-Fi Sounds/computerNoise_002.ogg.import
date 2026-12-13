@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://b182sxp1301bq"
+path="res://.godot/imported/computerNoise_002.ogg-801474e2990cd1b6dc816b83940b6861.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/Sci-Fi Sounds/computerNoise_002.ogg"
+dest_files=["res://.godot/imported/computerNoise_002.ogg-801474e2990cd1b6dc816b83940b6861.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

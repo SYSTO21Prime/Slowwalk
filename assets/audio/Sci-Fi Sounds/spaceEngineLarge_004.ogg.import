@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://foldpen132k3"
+path="res://.godot/imported/spaceEngineLarge_004.ogg-942f979b92239e0855381805d52c0b0a.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/Sci-Fi Sounds/spaceEngineLarge_004.ogg"
+dest_files=["res://.godot/imported/spaceEngineLarge_004.ogg-942f979b92239e0855381805d52c0b0a.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

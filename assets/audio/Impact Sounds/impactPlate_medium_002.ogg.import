@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://d3k6pbre66uew"
+path="res://.godot/imported/impactPlate_medium_002.ogg-15b82e77a5fe960deb2dd64d755d8b8a.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/Impact Sounds/impactPlate_medium_002.ogg"
+dest_files=["res://.godot/imported/impactPlate_medium_002.ogg-15b82e77a5fe960deb2dd64d755d8b8a.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

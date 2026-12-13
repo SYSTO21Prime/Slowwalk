@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://0ocd6u5sm45h"
+path="res://.godot/imported/impactGlass_medium_002.ogg-0d7ab4d47b9d8b792f22dac94c66648d.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/Impact Sounds/impactGlass_medium_002.ogg"
+dest_files=["res://.godot/imported/impactGlass_medium_002.ogg-0d7ab4d47b9d8b792f22dac94c66648d.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

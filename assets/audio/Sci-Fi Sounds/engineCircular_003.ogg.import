@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://b2qb6v8iataws"
+path="res://.godot/imported/engineCircular_003.ogg-38afabfa250b3991ee1aa0eda490344b.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/Sci-Fi Sounds/engineCircular_003.ogg"
+dest_files=["res://.godot/imported/engineCircular_003.ogg-38afabfa250b3991ee1aa0eda490344b.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

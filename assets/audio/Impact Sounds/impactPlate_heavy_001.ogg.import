@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://dey83irtjpi6w"
+path="res://.godot/imported/impactPlate_heavy_001.ogg-51ac17afbd3448d9e22f70c6e5d051f2.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/Impact Sounds/impactPlate_heavy_001.ogg"
+dest_files=["res://.godot/imported/impactPlate_heavy_001.ogg-51ac17afbd3448d9e22f70c6e5d051f2.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

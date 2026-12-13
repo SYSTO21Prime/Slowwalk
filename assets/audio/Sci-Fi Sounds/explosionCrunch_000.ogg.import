@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://bk8xglu4bnjxn"
+path="res://.godot/imported/explosionCrunch_000.ogg-7e04d1599429bdac2c58b52c64def012.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/Sci-Fi Sounds/explosionCrunch_000.ogg"
+dest_files=["res://.godot/imported/explosionCrunch_000.ogg-7e04d1599429bdac2c58b52c64def012.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

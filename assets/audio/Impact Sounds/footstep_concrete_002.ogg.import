@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://etxymvp74rna"
+path="res://.godot/imported/footstep_concrete_002.ogg-ff2e684c10551a380d123e8466c84a7d.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/Impact Sounds/footstep_concrete_002.ogg"
+dest_files=["res://.godot/imported/footstep_concrete_002.ogg-ff2e684c10551a380d123e8466c84a7d.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://bis7gapp83qjx"
+path="res://.godot/imported/impactMetal_light_003.ogg-942b268b79de4f6a248ef35da5b15b3a.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/Impact Sounds/impactMetal_light_003.ogg"
+dest_files=["res://.godot/imported/impactMetal_light_003.ogg-942b268b79de4f6a248ef35da5b15b3a.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://borbwgjnub84g"
+path="res://.godot/imported/impactBell_heavy_001.ogg-95ace39b0e0df2581ff8da1c3a4a693e.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/Impact Sounds/impactBell_heavy_001.ogg"
+dest_files=["res://.godot/imported/impactBell_heavy_001.ogg-95ace39b0e0df2581ff8da1c3a4a693e.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

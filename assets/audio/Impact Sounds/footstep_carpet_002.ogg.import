@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://cyjpba2iclse3"
+path="res://.godot/imported/footstep_carpet_002.ogg-8b3320f853efa12dfea201622cc3633c.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/Impact Sounds/footstep_carpet_002.ogg"
+dest_files=["res://.godot/imported/footstep_carpet_002.ogg-8b3320f853efa12dfea201622cc3633c.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

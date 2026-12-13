@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://dagn1tqcsldvk"
+path="res://.godot/imported/question_001.ogg-83f4ecc939a69e3e9c9f64c918957829.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/Interface sounds/question_001.ogg"
+dest_files=["res://.godot/imported/question_001.ogg-83f4ecc939a69e3e9c9f64c918957829.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

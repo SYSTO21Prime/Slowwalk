@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://bufacdrr4esq"
+path="res://.godot/imported/impactGeneric_light_003.ogg-732e3d616139158397946d7473f662f0.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/Impact Sounds/impactGeneric_light_003.ogg"
+dest_files=["res://.godot/imported/impactGeneric_light_003.ogg-732e3d616139158397946d7473f662f0.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

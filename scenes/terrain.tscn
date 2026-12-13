@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://duxyhehbs6ych"]
+
+[ext_resource type="Texture2D" uid="uid://d26ss4kqfbq6" path="res://texture_08.png" id="1_b0j75"]
+[ext_resource type="Script" uid="uid://dyiswykuti6vf" path="res://scripts/terrain.gd" id="1_oqplg"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0wfyh"]
+resource_local_to_scene = true
+size = Vector2(160, 40)
+
+[node name="Terrain" type="StaticBody2D" unique_id=1171119634]
+script = ExtResource("1_oqplg")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=819507483]
+offset_left = -80.0
+offset_top = -20.0
+offset_right = 80.0
+offset_bottom = 20.0
+mouse_filter = 2
+texture = ExtResource("1_b0j75")
+expand_mode = 1
+stretch_mode = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=222751357]
+shape = SubResource("RectangleShape2D_0wfyh")

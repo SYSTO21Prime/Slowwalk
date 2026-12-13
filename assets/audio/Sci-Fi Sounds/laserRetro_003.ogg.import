@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://cha5yp2mgpyqr"
+path="res://.godot/imported/laserRetro_003.ogg-958f07f16d2ad96f83832b63b18bbe50.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/Sci-Fi Sounds/laserRetro_003.ogg"
+dest_files=["res://.godot/imported/laserRetro_003.ogg-958f07f16d2ad96f83832b63b18bbe50.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

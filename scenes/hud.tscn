@@ -1,0 +1,251 @@
+[gd_scene format=3 uid="uid://bvhgs6atfnt55"]
+
+[ext_resource type="Script" uid="uid://dgbrnekxehn30" path="res://scripts/hud.gd" id="1_5pdws"]
+[ext_resource type="FontFile" uid="uid://c7q21kv3t6mj6" path="res://assets/ui/Font/Kenney Future Narrow.ttf" id="1_ahhtf"]
+[ext_resource type="Texture2D" uid="uid://d2xtmxscv1vsy" path="res://assets/ui/PNG/Grey/Double/bar_square_gloss_large.png" id="2_5ysmq"]
+[ext_resource type="Texture2D" uid="uid://bqcs3ml7inerg" path="res://assets/ui/PNG/Green/Double/bar_square_gloss_large.png" id="3_6fi6k"]
+[ext_resource type="Texture2D" uid="uid://cfrpdea6o81u1" path="res://assets/narrator/Aggitated_Narr.png" id="3_hd3ao"]
+[ext_resource type="Texture2D" uid="uid://c7coqhasvuw0t" path="res://assets/narrator/Normal_Narr.png" id="4_6fi6k"]
+[ext_resource type="Texture2D" uid="uid://bfnh4nejkrpo1" path="res://assets/ui/PNG/Yellow/Double/bar_square_gloss_large.png" id="5_uo2fv"]
+[ext_resource type="Texture2D" uid="uid://dmo12bru37i8i" path="res://assets/ui/PNG/Grey/Double/bar_round_gloss_large_square.png" id="6_047uy"]
+
+[sub_resource type="Theme" id="Theme_toqtt"]
+default_font = ExtResource("1_ahhtf")
+default_font_size = 16
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0i1j5"]
+bg_color = Color(0.14509805, 0.14509805, 0.14509805, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_ahhtf"]
+font_size = 11
+font_color = Color(0.8392157, 0.87058824, 0.8980392, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_oo0fn"]
+font_size = 24
+
+[node name="HUD" type="CanvasLayer" unique_id=973289290]
+script = ExtResource("1_5pdws")
+normal_portrait = ExtResource("4_6fi6k")
+irritated_portrait = ExtResource("3_hd3ao")
+
+[node name="Interface" type="Control" parent="." unique_id=1822122170]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_toqtt")
+
+[node name="Dashboard" type="Panel" parent="Interface" unique_id=935702721]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -90.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_styles/panel = SubResource("StyleBoxFlat_0i1j5")
+
+[node name="DashboardLayout" type="HBoxContainer" parent="Interface/Dashboard" unique_id=144212494]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="BatterySection" type="PanelContainer" parent="Interface/Dashboard/DashboardLayout" unique_id=1959552642]
+custom_minimum_size = Vector2(125, 0)
+layout_mode = 2
+
+[node name="BatteryLayout" type="VBoxContainer" parent="Interface/Dashboard/DashboardLayout/BatterySection" unique_id=1111286561]
+layout_mode = 2
+alignment = 1
+
+[node name="BatteryLabel" type="Label" parent="Interface/Dashboard/DashboardLayout/BatterySection/BatteryLayout" unique_id=2045234489]
+layout_mode = 2
+text = "BATTERY STRESS"
+label_settings = SubResource("LabelSettings_ahhtf")
+horizontal_alignment = 1
+
+[node name="BatteryValue" type="Label" parent="Interface/Dashboard/DashboardLayout/BatterySection/BatteryLayout" unique_id=299063618]
+layout_mode = 2
+text = "0%"
+label_settings = SubResource("LabelSettings_oo0fn")
+horizontal_alignment = 1
+
+[node name="BatteryProgress" type="TextureProgressBar" parent="Interface/Dashboard/DashboardLayout/BatterySection/BatteryLayout" unique_id=394803517]
+custom_minimum_size = Vector2(110, 14)
+layout_mode = 2
+step = 0.1
+nine_patch_stretch = true
+texture_under = ExtResource("2_5ysmq")
+texture_progress = ExtResource("3_6fi6k")
+
+[node name="NarratorSection" type="PanelContainer" parent="Interface/Dashboard/DashboardLayout" unique_id=216305086]
+custom_minimum_size = Vector2(85, 0)
+layout_mode = 2
+
+[node name="NarratorPortrait" type="TextureRect" parent="Interface/Dashboard/DashboardLayout/NarratorSection" unique_id=1173212236]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+texture = ExtResource("4_6fi6k")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="SubtitileSection" type="PanelContainer" parent="Interface/Dashboard/DashboardLayout" unique_id=694989664]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Subtitle Layout" type="VBoxContainer" parent="Interface/Dashboard/DashboardLayout/SubtitileSection" unique_id=635142659]
+layout_mode = 2
+alignment = 1
+
+[node name="NarratorLabel" type="Label" parent="Interface/Dashboard/DashboardLayout/SubtitileSection/Subtitle Layout" unique_id=1326881084]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.95686275, 0.7882353, 0.3647059, 1)
+theme_override_font_sizes/font_size = 11
+text = "CONTROLLER :"
+
+[node name="SubtitleText" type="Label" parent="Interface/Dashboard/DashboardLayout/SubtitileSection/Subtitle Layout" unique_id=1061188680]
+layout_mode = 2
+theme_override_font_sizes/font_size = 13
+text = "Take it slow, will you?"
+autowrap_mode = 3
+
+[node name="TimeSection" type="PanelContainer" parent="Interface/Dashboard/DashboardLayout" unique_id=1241692332]
+custom_minimum_size = Vector2(125, 0)
+layout_mode = 2
+
+[node name="TimeLayout" type="VBoxContainer" parent="Interface/Dashboard/DashboardLayout/TimeSection" unique_id=231209722]
+layout_mode = 2
+
+[node name="TimerLabel" type="Label" parent="Interface/Dashboard/DashboardLayout/TimeSection/TimeLayout" unique_id=261764268]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.8392157, 0.87058824, 0.8980392, 1)
+theme_override_font_sizes/font_size = 10
+text = "ELAPSED TIME"
+horizontal_alignment = 1
+
+[node name="TimerValue" type="Label" parent="Interface/Dashboard/DashboardLayout/TimeSection/TimeLayout" unique_id=1639828686]
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "00:00"
+horizontal_alignment = 1
+
+[node name="WaitLabel" type="Label" parent="Interface/Dashboard/DashboardLayout/TimeSection/TimeLayout" unique_id=1382635395]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.95686275, 0.7882353, 0.3647059, 1)
+theme_override_font_sizes/font_size = 10
+text = "WAIT TIME"
+horizontal_alignment = 1
+
+[node name="WaitBlocks" type="HBoxContainer" parent="Interface/Dashboard/DashboardLayout/TimeSection/TimeLayout" unique_id=1753722207]
+layout_mode = 2
+alignment = 1
+
+[node name="Block1" type="TextureProgressBar" parent="Interface/Dashboard/DashboardLayout/TimeSection/TimeLayout/WaitBlocks" unique_id=500185979]
+custom_minimum_size = Vector2(18, 12)
+layout_mode = 2
+max_value = 1.0
+step = 0.5
+value = 1.0
+nine_patch_stretch = true
+texture_under = ExtResource("2_5ysmq")
+texture_progress = ExtResource("5_uo2fv")
+
+[node name="Block2" type="TextureProgressBar" parent="Interface/Dashboard/DashboardLayout/TimeSection/TimeLayout/WaitBlocks" unique_id=1686941064]
+custom_minimum_size = Vector2(18, 12)
+layout_mode = 2
+max_value = 1.0
+step = 0.5
+value = 1.0
+nine_patch_stretch = true
+texture_under = ExtResource("2_5ysmq")
+texture_progress = ExtResource("5_uo2fv")
+
+[node name="Block3" type="TextureProgressBar" parent="Interface/Dashboard/DashboardLayout/TimeSection/TimeLayout/WaitBlocks" unique_id=122853861]
+custom_minimum_size = Vector2(18, 12)
+layout_mode = 2
+max_value = 1.0
+step = 0.5
+value = 1.0
+nine_patch_stretch = true
+texture_under = ExtResource("2_5ysmq")
+texture_progress = ExtResource("5_uo2fv")
+
+[node name="Block4" type="TextureProgressBar" parent="Interface/Dashboard/DashboardLayout/TimeSection/TimeLayout/WaitBlocks" unique_id=1608377676]
+custom_minimum_size = Vector2(18, 12)
+layout_mode = 2
+max_value = 1.0
+step = 0.5
+value = 1.0
+nine_patch_stretch = true
+texture_under = ExtResource("2_5ysmq")
+texture_progress = ExtResource("5_uo2fv")
+
+[node name="Block5" type="TextureProgressBar" parent="Interface/Dashboard/DashboardLayout/TimeSection/TimeLayout/WaitBlocks" unique_id=1296868611]
+custom_minimum_size = Vector2(18, 12)
+layout_mode = 2
+max_value = 1.0
+step = 0.5
+value = 1.0
+nine_patch_stretch = true
+texture_under = ExtResource("2_5ysmq")
+texture_progress = ExtResource("5_uo2fv")
+
+[node name="DialSection" type="PanelContainer" parent="Interface/Dashboard/DashboardLayout" unique_id=1811135310]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+
+[node name="DialLayout" type="VBoxContainer" parent="Interface/Dashboard/DashboardLayout/DialSection" unique_id=492603057]
+layout_mode = 2
+alignment = 1
+
+[node name="DialLabel" type="Label" parent="Interface/Dashboard/DashboardLayout/DialSection/DialLayout" unique_id=877830406]
+layout_mode = 2
+size_flags_vertical = 1
+theme_override_colors/font_color = Color(0.8392157, 0.87058824, 0.8980392, 1)
+theme_override_font_sizes/font_size = 10
+text = "INTENSITY"
+horizontal_alignment = 1
+
+[node name="DialFace" type="Control" parent="Interface/Dashboard/DashboardLayout/DialSection/DialLayout" unique_id=670727186]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="DialBackground" type="TextureRect" parent="Interface/Dashboard/DashboardLayout/DialSection/DialLayout/DialFace" unique_id=249207355]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("6_047uy")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="DialNeedle" type="ColorRect" parent="Interface/Dashboard/DashboardLayout/DialSection/DialLayout/DialFace" unique_id=1532144902]
+layout_mode = 1
+offset_left = 30.0
+offset_top = 8.0
+offset_right = 34.0
+offset_bottom = 32.0
+rotation = -2.3561945
+pivot_offset = Vector2(2, 24)
+color = Color(0.8509804, 0.21176471, 0.21176471, 1)
+
+[node name="DialValue" type="Label" parent="Interface/Dashboard/DashboardLayout/DialSection/DialLayout/DialFace" unique_id=1427003125]
+layout_mode = 1
+offset_left = 3.0
+offset_top = 35.0
+offset_right = 66.99997
+offset_bottom = 55.0
+theme_override_colors/font_color = Color(0.5294151, 0.627969, 0.70283973, 1)
+theme_override_font_sizes/font_size = 14
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1

@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://sicjyjfew15k"
+path="res://.godot/imported/switch_002.ogg-6ef29a2229dfb7eb6b0b6f6144d2d9cc.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/Interface sounds/switch_002.ogg"
+dest_files=["res://.godot/imported/switch_002.ogg-6ef29a2229dfb7eb6b0b6f6144d2d9cc.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://5nle1ssdco74"
+path="res://.godot/imported/doorClose_000.ogg-4fa71ae40095aaec788b0a33440797ad.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/Sci-Fi Sounds/doorClose_000.ogg"
+dest_files=["res://.godot/imported/doorClose_000.ogg-4fa71ae40095aaec788b0a33440797ad.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

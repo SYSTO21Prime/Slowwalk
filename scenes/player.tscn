@@ -1,0 +1,199 @@
+[gd_scene format=3 uid="uid://nlaxxj8jxwmx"]
+
+[ext_resource type="Script" uid="uid://v6nj0hqevl1s" path="res://scripts/player.gd" id="1_3vyb7"]
+[ext_resource type="Texture2D" uid="uid://dsvg4m8fyqwgj" path="res://assets/robot/tracks_long1.png" id="2_dqkch"]
+[ext_resource type="Texture2D" uid="uid://qqpdxi3whwab" path="res://assets/robot/tracks_long2.png" id="3_qlg0r"]
+[ext_resource type="Texture2D" uid="uid://bpqu5xyqp6iyd" path="res://assets/robot/robot_redBody.png" id="4_tuyoq"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_smehm"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_dqkch")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_qlg0r")
+}],
+"loop": 1,
+"name": &"drive",
+"speed": 8.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_3vyb7"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_dqkch")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_qlg0r")
+}],
+"loop": 1,
+"name": &"drive",
+"speed": 8.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_dqkch"]
+size = Vector2(54, 36.5)
+
+[sub_resource type="Animation" id="Animation_qlg0r"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Visuals/Body:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Visuals/Body:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_dqkch"]
+resource_name = "idle"
+loop_mode = 2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Visuals/Body:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = false
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5, 1),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(0, -8), Vector2(0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Visuals/Body:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_fjrip"]
+resource_name = "jump"
+length = 0.19999999999999998
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Visuals/Body:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(0.9, 1.15)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Visuals/Body:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(0, -10)]
+}
+
+[sub_resource type="Animation" id="Animation_tuyoq"]
+resource_name = "overload"
+length = 0.19999999999999998
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Visuals/Body:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1.15, 0.75)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Visuals/Body:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(0, 15)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_qlg0r"]
+_data = {
+&"RESET": SubResource("Animation_qlg0r"),
+&"idle": SubResource("Animation_dqkch"),
+&"jump": SubResource("Animation_fjrip"),
+&"overload": SubResource("Animation_tuyoq")
+}
+
+[node name="player" type="CharacterBody2D" unique_id=278688728]
+script = ExtResource("1_3vyb7")
+walking_speed = 120.0
+jump_strength = 300.0
+
+[node name="Visuals" type="Node2D" parent="." unique_id=1827201258]
+scale = Vector2(0.25, 0.25)
+
+[node name="Backtreds" type="AnimatedSprite2D" parent="Visuals" unique_id=2140752585]
+position = Vector2(45, 55)
+sprite_frames = SubResource("SpriteFrames_smehm")
+animation = &"drive"
+frame_progress = 0.4551024
+
+[node name="Propulsion" type="CPUParticles2D" parent="Visuals" unique_id=597317487]
+position = Vector2(0, 75)
+emitting = false
+amount = 30
+lifetime = 0.35000000000000003
+direction = Vector2(0, 1)
+spread = 20.0
+gravity = Vector2(0, 150)
+initial_velocity_min = 150.0
+initial_velocity_max = 250.0
+scale_amount_min = 4.0
+scale_amount_max = 8.0
+color = Color(1, 0.7019608, 0.2784314, 1)
+
+[node name="Body" type="Sprite2D" parent="Visuals" unique_id=808949323]
+texture = ExtResource("4_tuyoq")
+
+[node name="Fronttreads" type="AnimatedSprite2D" parent="Visuals" unique_id=374828370]
+position = Vector2(-25, 65)
+sprite_frames = SubResource("SpriteFrames_3vyb7")
+animation = &"drive"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=58998341]
+position = Vector2(0, 2.25)
+shape = SubResource("RectangleShape2D_dqkch")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1529635269]
+libraries/ = SubResource("AnimationLibrary_qlg0r")

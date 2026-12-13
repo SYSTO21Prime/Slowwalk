@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://ciuwg8og3iqep"
+path="res://.godot/imported/doorOpen_002.ogg-9da88eb1bcf895cac8ebaba70b66164b.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/Sci-Fi Sounds/doorOpen_002.ogg"
+dest_files=["res://.godot/imported/doorOpen_002.ogg-9da88eb1bcf895cac8ebaba70b66164b.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
